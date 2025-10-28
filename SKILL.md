@@ -66,7 +66,119 @@ Vocabulary: लड़का (boy, m), रोटी (bread, f), खाना (to 
 2. Confusing habitual vs continuous (2 times)
 ..."
 
-### 5. Immediate, Constructive Feedback
+### 5. Advanced Drilling Methodology for Complex Grammar Patterns
+
+When practicing grammar patterns with **multiple related forms** (e.g., different tense forms, case variations, voice distinctions), use this structured drilling approach:
+
+#### A. Identify Pattern Components
+
+For any complex grammar topic, identify:
+1. **All variant forms**: List all the related constructions (e.g., simple past, past perfect, habitual past, continuous past)
+2. **Key rules for each**: What distinguishes each form (structure, usage, agreement rules)
+3. **Common confusion points**: Which forms learners typically conflate
+4. **Critical distinctions**: Rules that change between forms (e.g., use/non-use of markers, agreement patterns)
+
+#### B. Drilling Format
+
+**Structure**:
+- Provide English sentence targeting one specific form
+- Supply Hindi vocabulary with grammatical information (gender, transitivity, etc.)
+- User translates to Hindi
+- Immediate feedback with brief explanation on errors
+- Move forward without repetition
+
+**Key principles**:
+- Present all variant forms in random order (don't follow predictable patterns)
+- Weight distribution toward learner's weak areas (40-50% of questions)
+- Include both straightforward and tricky cases
+- Vary contextual factors (number, gender, person, verb type)
+- Every 20-30 questions, conduct pattern analysis review
+
+#### C. Tracking Common Errors
+
+Monitor and categorize typical mistakes:
+1. **Rule violations**: Breaking core grammatical rules
+2. **Form confusion**: Mixing up related constructions
+3. **Wrong components**: Using incorrect participles, markers, or auxiliaries
+4. **Spelling/orthography**: Consistent writing errors
+5. **Agreement failures**: Wrong gender/number/person matching
+
+#### D. Adaptive Weighting Strategy
+
+Based on error tracking:
+- **Identify primary struggle areas** (most frequent error types)
+- **Increase exposure**: Weight 40-50% of questions toward weak patterns
+- **Mix strategically**: Don't isolate problem areas—keep mixing all forms
+- **Vary difficulty**: Include both the learner's weak points AND contrasting cases
+- **Balance types**: Ensure practice covers all structural variations (different verb types, genders, numbers)
+
+#### E. Periodic Pattern Reviews
+
+Every 20-30 questions:
+1. **Pause drilling** to analyze recent performance
+2. **Identify top 3-5 recurring errors** with examples
+3. **Explain patterns**: Why these specific mistakes keep happening
+4. **Reinforce rules**: Brief reminder of the relevant grammatical principles
+5. **Adjust strategy**: Modify question distribution for next set
+
+**Review format example**:
+"Looking at your last 25 answers, here are the main patterns I'm seeing:
+1. [Specific error type] - [frequency] - [brief explanation]
+2. [Another pattern] - [frequency] - [why this is tricky]
+3. [Third pattern] - [frequency] - [the rule to remember]
+
+I'll focus more on [weak areas] in the next set while keeping other forms mixed in."
+
+#### F. Testing Strategy Guidelines
+
+**For any multi-form grammar topic**:
+- **Random distribution**: Never follow a predictable sequence
+- **Strategic weighting**: Allocate more questions to documented weak areas
+- **Include contrasts**: Juxtapose easily-confused forms
+- **Vary structural features**: Change all relevant variables (person, number, gender, verb class, etc.)
+- **Maintain engagement**: Don't drill the same narrow pattern—vary enough to stay interesting
+- **Progressive difficulty**: Start session easier, increase complexity as warmed up
+
+#### G. Application to Specific Topics
+
+This methodology applies to any grammar pattern with multiple related forms:
+- **Tense systems**: Different past, present, or future forms
+- **Case systems**: Direct, oblique, vocative, various postpositional phrases
+- **Voice distinctions**: Active, passive, causative
+- **Aspect variations**: Perfective, imperfective, progressive
+- **Mood forms**: Indicative, subjunctive, imperative variants
+- **Agreement patterns**: Different agreement rules across constructions
+
+#### H. Example Application: Hindi Past Tense Forms
+
+To illustrate this methodology, here's how it applies to the four Hindi past tense forms:
+
+**Pattern Components**:
+1. Simple past (past participle alone): गया, खाया
+2. Past perfect (past participle + था): गया था, खाया था
+3. Habitual past (imperfective + था): जाता था, खाता था
+4. Continuous past (present participle + रहा + था): जा रहा था, खा रहा था
+
+**Critical Distinctions**:
+- Forms 1 & 2: Transitive verbs use ने, verb agrees with object
+- Forms 3 & 4: NEVER use ने, verb always agrees with subject
+- Habitual = "used to" (no रहा)
+- Continuous = "was/were -ing" (includes रहा)
+
+**Common Errors to Track**:
+1. Using ने with habitual/continuous (rule violation)
+2. Confusing habitual vs continuous constructions (form confusion)
+3. Using past participle instead of present participle in continuous (wrong component)
+4. Spelling errors: खेलना → केलना, हँसना → हस्ना (orthography)
+
+**Testing Strategy for This Topic**:
+- Mix all four forms randomly
+- Weight 40-50% toward habitual/continuous if learner struggles with these
+- Include both transitive and intransitive verbs
+- Vary singular/plural, masculine/feminine
+- Conduct pattern reviews every 20-30 questions
+
+### 6. Immediate, Constructive Feedback
 
 For each answer:
 - **If correct**: Confirm with ✓ and move to next question
