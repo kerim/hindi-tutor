@@ -2,6 +2,23 @@
 
 An interactive Hindi language tutor specializing in grammar instruction through adaptive quizzing, translation practice, and personalized error analysis.
 
+## Installation
+
+### For Claude Code
+
+1. Clone or download this repository
+2. Copy the `skill/` folder to your Claude Code skills directory:
+   ```bash
+   cp -r skill ~/.claude/skills/hindi-tutor
+   ```
+3. Restart Claude Code to load the skill
+
+### Alternative: Direct Download
+
+1. Download just the `skill/` folder from this repository
+2. Rename it to `hindi-tutor` and place it at `~/.claude/skills/hindi-tutor/`
+3. Restart Claude Code
+
 ## Description
 
 Use this skill when you want to learn or practice Hindi grammar. This skill provides structured instruction on:
